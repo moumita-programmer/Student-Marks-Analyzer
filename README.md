@@ -53,5 +53,21 @@ The project generates four charts:
 ## 👩‍💻 Author
 Moumita Bose
 
+## 📚 What I Learned
+
+- Python fundamentals and functions.
+- Working with lists and dictionaries.
+- Data validation and conditional statements.
+- Data analysis using Python.
+- Data visualization using Matplotlib.
+- Uploading and managing projects on GitHub.
+
+## 🚀 Future Improvements
+
+- Add CSV file support.
+- Create an interactive dashboard.
+- Add student data export functionality.
+- Improve visualization and user interface.
+
 ## 🎓 Project Level
 Beginner – Python Mini Project
